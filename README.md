@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BnB Booking Starter / Template per B&B
 
-## Getting Started
+[English 🇬🇧](#english) | [Italiano 🇮🇹](#italiano)
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<a name="english"></a>
+## English 🇬🇧
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Description
+An open-source Next.js template optimized for Bed & Breakfasts, Vacation Rentals, and small hospitality businesses. Designed for high performance (Core Web Vitals), SEO, and conversion optimization.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Features
+- **Next.js 15 (App Router)**: The latest React framework for production.
+- **Tailwind CSS**: Rapid UI development with utility-first CSS.
+- **SEO Optimized**: Pre-configured JSON-LD Schemas for `LodgingBusiness`.
+- **Fast Performance**: Targets 100/100 Lighthouse score.
+- **Mobile First**: Fully responsive design.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Getting Started
 
-## Learn More
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Open [http://localhost:3000](http://localhost:3000) with your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+<a name="italiano"></a>
+## Italiano 🇮🇹
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Descrizione
+Un template open-source in Next.js ottimizzato per Bed & Breakfast, Case Vacanze e piccole strutture ricettive. Progettato per alte prestazioni (Core Web Vitals), SEO e ottimizzazione delle conversioni.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Funzionalità
+- **Next.js 15 (App Router)**: L'ultimo framework React per la produzione.
+- **Tailwind CSS**: Sviluppo UI rapido con CSS utility-first.
+- **Ottimizzato SEO**: Schemi JSON-LD pre-configurati per `LodgingBusiness`.
+- **Prestazioni Veloci**: Obiettivo punteggio Lighthouse 100/100.
+- **Mobile First**: Design completamente responsive.
+
+### Come Iniziare
+
+1. **Installa le dipendenze**:
+   ```bash
+   npm install
+   ```
+
+2. **Avvia il server di sviluppo**:
+   ```bash
+   npm run dev
+   ```
+
+3. Apri [http://localhost:3000](http://localhost:3000) nel tuo browser.
